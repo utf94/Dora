@@ -1,0 +1,16 @@
+{
+  "name": "dora",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dora plugin runtime and CLI pipeline",
+  "bin": {
+    "dora": "./scripts/dora.js"
+  },
+  "scripts": {
+    "test": "node --test tests"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
